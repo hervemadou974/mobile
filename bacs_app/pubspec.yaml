@@ -1,0 +1,31 @@
+name: bacs_app
+description: "A new Flutter project for managing BacJaune with SQLite and archiving."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Dépendances pour le projet :
+  sqflite: ^2.3.2
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+  excel: ^2.0.1
+  open_file: ^3.2.1   # <--- AJOUTE cette ligne
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  http: ^1.1.0
+flutter:
+  uses-material-design: true
